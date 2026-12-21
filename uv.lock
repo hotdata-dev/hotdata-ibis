@@ -127,7 +127,7 @@ wheels = [
 
 [[package]]
 name = "hotdata"
-version = "0.15.1"
+version = "0.16.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pydantic" },
@@ -135,9 +135,9 @@ dependencies = [
     { name = "typing-extensions" },
     { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/4d/19/228f3e26eae1c8ed4941fbd510c758eacad94a5fd6c6993ce10319ddc8a0/hotdata-0.15.1.tar.gz", hash = "sha256:ac1a57929ba37a10e5fd1c589b2c4c663bd4ebaf33eff56f319580ef82838742", size = 245116, upload-time = "2026-11-19T19:54:21.107Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/f5/67/0e92f3e1cc0a77e1749b464d9b40cfbbd5c3b407a5deb3c887566ec92fcf/hotdata-0.16.0.tar.gz", hash = "sha256:63dc99f4b21b934b0634ba93eaf05c12788fb7aae7f0438bf6a3eaae33c1120f", size = 252310, upload-time = "2026-12-18T17:28:28.667Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/7d/8a/2879eef8c20a9db317320f42ab85c9264197340db770b0f77789c76ec767/hotdata-0.15.1-py3-none-any.whl", hash = "sha256:de8ce1f9deb50259aa9817a851cd29a29c90963d31ab7e8804b9a0f29941cd3d", size = 348476, upload-time = "2026-11-19T19:54:19.584Z" },
+    { url = "https://files.pythonhosted.org/packages/b8/a3/a0dc56bc683de2247fbff9f64aa0ab599ad89a954470ee555f40c5380004/hotdata-0.16.0-py3-none-any.whl", hash = "sha256:bac4aba0a83ca387b5321d9afcc005efbd500221f205cfde365255334fa69a54", size = 362969, upload-time = "2026-12-18T17:28:27.3Z" },
 ]
 
 [[package]]
@@ -165,7 +165,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "hotdata", specifier = ">=0.15,<0.16" },
+    { name = "hotdata", specifier = ">=0.15,<0.17" },
     { name = "ibis-framework", specifier = ">=12,<13" },
     { name = "pandas", specifier = ">=2" },
     { name = "pyarrow", specifier = ">=16" },
